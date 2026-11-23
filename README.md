@@ -28,6 +28,7 @@ Your AI agent for Coinbase tokenized stocks on Base. Tell it what you want in pl
 - ⚡ **One-click baskets:** pay with USDC or ETH, every swap routed onchain, non-custodial
 - 📇 **Onchain indexes:** publish a basket to a [verified registry contract](https://basescan.org/address/0xdd059D85d1327a5A4b9cA14cF0A6DF82C7b86909#code), share it as a link card, anyone can buy it
 - 📰 **News tab:** SEC filings and press releases with the token's price change since each was published
+- 🪙 **Paired tab:** the meme and community tokens on Base whose pools trade against a tokenized stock, read-only, linked to each stock's page
 - 🔗 Every transaction carries an ERC-8021 Builder Code
 
 **Links:** [Live app](https://maxxagent.xyz) · [Source code](https://github.com/0xAxelowETH/maxxagent) · [Verify page](https://maxxagent.xyz/verify)
