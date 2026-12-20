@@ -17,6 +17,7 @@
 | Project | What it is | |
 |---|---|---|
 | **[Blockset](https://github.com/0xAxelowETH/blockset)** | Page templates, loaders and pixel characters for crypto apps on Base, in plain HTML, CSS and JavaScript | [Demo](https://0xaxeloweth.github.io/blockset/) |
+| **[Hopbar](https://github.com/0xAxelowETH/hopbar)** | A tab bar with real physics: one custom element, five animations, no dependencies | [Demo](https://0xaxeloweth.github.io/hopbar/) |
 | **[NecroLock](https://github.com/0xAxelowETH/necrolock)** | Launch coins on Bankr with liquidity locked forever, on four chains | [Live](https://necrolock.fun) |
 | **[MAXXAGENT](https://github.com/0xAxelowETH/maxxagent)** | Baskets of Coinbase tokenized stocks on Base, bought from your own wallet. Built for Base Stocks Maxxing Season | [Live](https://maxxagent.xyz) |
 | **[Bankr SDK Pad Index](https://github.com/0xAxelowETH/bankr-sdk-pad-index)** | Independent index of every launchpad built on the Bankr Launch SDK, with fees, history and tokens | |
